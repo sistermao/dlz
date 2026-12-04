@@ -1,0 +1,11 @@
+.relative.h-14.w-28{height:5rem;width:10rem}
+main>section:first-child{padding-top:2.5rem}
+main>section:first-child .btn:not(.btn-blue){background:var(--ink);color:var(--paper);border-color:var(--ink)}
+main>section:first-child .btn:not(.btn-blue):hover{background:#303635;color:white}
+[class~="bg-[#e4e8e3]"] .relative.aspect-\[4\/3\]::after{content:"";position:absolute;right:1.25rem;bottom:1.25rem;width:7rem;height:8rem;background:url('/images/brand/white-logo.webp') center/contain no-repeat;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35));pointer-events:none}
+@media (max-width:640px){[class~="bg-[#e4e8e3]"] .relative.aspect-\[4\/3\]::after{width:5rem;height:6rem;right:.75rem;bottom:.75rem}}
+main>section:first-child .flex.flex-wrap .btn{width:270px}
+@media (max-width:640px){main>section:first-child .flex.flex-wrap .btn{width:100%}}
+main>section:first-child{min-height:0;height:auto}
+@media (min-width:641px){main>section:first-child .flex.flex-wrap{flex-wrap:nowrap}}
+[class~="bg-[#e4e8e3]"] .relative.aspect-\[4\/3\] img{object-fit:contain}

@@ -1,0 +1,8 @@
+@media (min-width:641px){
+  .hero-grid{align-items:stretch!important;min-height:0!important;padding-top:0!important;padding-bottom:0!important}
+  .hero-copy{height:520px;transform:none!important}
+  .hero-actions{position:static!important;top:auto!important;transform:none!important;margin-top:auto!important}
+  .hero-media{height:520px!important;max-height:520px!important;aspect-ratio:auto!important}
+}
+.bg-\[\#e4e8e3\] .relative.aspect-\[4\/3\]::after{display:none!important}
+.daily-image::after{display:none!important;content:none!important}

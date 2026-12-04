@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import './refinements.css';
+@import './hero-layout.css';
+@import '../components/element-avatar.css';
+@import '../components/element-avatar-overrides.css';
+:root{--paper:#f5f2ea;--ink:#171c1b;--blue:#1f607f;--line:#d9d5ca}
+*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif} h1,h2,h3,h4,.serif{font-family:'Noto Serif SC',Georgia,serif;font-weight:500} a{text-decoration:none;color:inherit}.container{width:min(1180px,calc(100% - 40px));margin:0 auto}.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#66706d}.cn{display:block;margin-top:.45rem;font-family:'Noto Serif SC',serif;font-size:.48em;letter-spacing:.08em;color:#69716e;font-weight:400}.cn-inline{font-family:'Noto Serif SC',serif;font-size:.75em;color:#69716e;font-weight:400;letter-spacing:.05em}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid var(--ink);font-size:12px;letter-spacing:.12em;text-transform:uppercase;transition:.2s}.btn:hover{background:var(--ink);color:var(--paper)}.btn-blue{background:var(--blue);border-color:var(--blue);color:white}.btn-blue:hover{background:#184b62}.line{border-color:var(--line)}
+.music-toggle{position:fixed;z-index:60;top:92px;right:18px;width:44px;height:44px;border:1px solid rgba(23,28,27,.28);border-radius:999px;background:rgba(245,242,234,.92);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:2px;cursor:pointer;box-shadow:0 7px 22px rgba(23,28,27,.1);backdrop-filter:blur(10px);transition:transform .2s ease,background-color .2s ease,color .2s ease}.music-toggle:hover{transform:translateY(-1px);background:var(--ink);color:var(--paper)}.music-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:3px}.music-note{font-family:Georgia,serif;font-size:23px;line-height:1}.music-state{position:absolute;right:-2px;bottom:-3px;min-width:21px;padding:2px 4px;border-radius:8px;background:var(--ink);color:var(--paper);font-size:7px;font-weight:600;line-height:1;letter-spacing:.08em}.music-toggle.is-playing .music-note{animation:music-pulse 1.8s ease-in-out infinite}.music-toggle.is-playing .music-state{background:var(--blue)}
+@keyframes music-pulse{0%,100%{transform:rotate(-4deg) scale(1)}50%{transform:rotate(5deg) scale(1.12)}}
+@media (min-width:768px){.music-toggle{right:28px}}

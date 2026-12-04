@@ -1,0 +1,13 @@
+.avatar-card{height:100%;min-height:0;padding:20px;display:flex;flex-direction:column;justify-content:flex-start}
+.avatar-scene{height:255px;flex:0 0 255px;padding-top:28px;transform:scale(.88);transform-origin:top center}
+.avatar-preview-grid .avatar-card{min-width:0;padding:12px}
+.avatar-preview-grid .avatar-scene{height:175px;flex-basis:175px;transform:scale(.58);transform-origin:top center}
+.avatar-preview-grid .avatar-card>.eyebrow{display:none}
+.avatar-preview-grid .avatar-card>h3{margin-top:4px;font-size:17px;text-align:center}
+.avatar-preview-grid .avatar-card>p:last-child{font-size:11px;line-height:1.45;text-align:center}
+.avatar-preview-grid .avatar-card .cn{display:none}
+.image-avatar-card{position:relative;overflow:hidden}
+.image-avatar-scene{position:relative;height:290px;width:100%;overflow:hidden}
+.image-avatar-scene .avatar-orbit{z-index:2;right:4px;top:4px}
+.avatar-preview-grid .image-avatar-scene{height:175px;flex-basis:175px}
+.avatar-preview-grid .image-avatar-scene .avatar-orbit{width:34px;height:34px;font-size:16px}

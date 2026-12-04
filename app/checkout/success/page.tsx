@@ -1,0 +1,1 @@
+import Link from 'next/link'; export default function Success(){return <main className="container py-32 text-center"><p className="eyebrow">Order confirmed</p><h1 className="mt-5 text-5xl">谢谢你的选择。</h1><p className="mx-auto mt-5 max-w-md leading-8 text-slate-600">订单确认邮件将发送至你的邮箱。愿这一线香气，在日常里与你相伴。</p><Link href="/shop" className="btn btn-blue mt-9">继续探索</Link></main>}
